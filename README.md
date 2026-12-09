@@ -4,62 +4,37 @@
 
 **Live project:** [luckycookie.app](https://luckycookie.app)
 
-Lucky Cookie is a personal web product that started as a small interactive experiment and gradually evolved into a broader exercise in **UX/UI, product thinking, visual design, QA, and front-end implementation**.
+**One fortune a day. A moment to pause.**
 
-I originally built the project as **Fortune Cookie**, a digital interpretation of the familiar fortune-cookie experience: users could reveal a positive message and a set of random numbers once per day.
+Lucky Cookie began with a simple idea: open a digital fortune cookie and receive a message for the day. But as I developed the experience, I became interested in the meaning behind that small interaction.
 
-Over time, I kept revisiting the idea — testing the experience, identifying friction, refining the visual system, improving responsive behavior, and learning enough front-end development to implement the changes myself.
+Many digital products encourage us to keep going—to scroll, skip, refresh, and try again until we find something we like. Lucky Cookie takes a different approach: **you can reveal one fortune a day**.
 
-The current project is **Lucky Cookie 2.0**.
+The intention is to create a brief pause. A moment to breathe, sit with what appears, and accept that we can’t control every outcome. What we can choose is how we respond.
 
-It works and is publicly deployed, but it is still evolving.
+## From concept to working product
 
----
+I built Lucky Cookie to explore how an idea could become a functional digital experience. My first priority was to develop the concept and make its interactions work. The interface still has room for improvement, and visual refinement is part of the work ahead.
 
-## Why I built it
+Before making further visual changes, I want to observe how people use the product: what they understand, what feels natural, and where the experience could be clearer. Those insights will guide the next iteration.
 
-My background is primarily in **brand and visual design**, not software development.
+Originally created as **Fortune Cookie**, the project evolved into **Lucky Cookie 2.0**, revisiting both its concept and identity while keeping its core interaction. The current version is live and continues to evolve.
 
-Lucky Cookie became a way for me to explore what happens when design decisions move beyond static screens and need to work as an actual product.
+## Beyond the fortune
 
-The project allowed me to work across several areas I care about:
+I’m interested in creating products that make room for reflection and more meaningful connections between people. I’m also interested in how brands can take part in those experiences—bringing what they say, what they show, and how they respond to people into closer alignment.
 
-- UX/UI design
-- interaction design
-- responsive behavior
-- usability and heuristic evaluation
-- QA and iterative testing
-- content structure
-- multilingual experiences
-- basic front-end development
-- product thinking
-- deployment and maintenance
+I see potential for Lucky Cookie as a **white-label product**: an experience that could be adapted for different organizations and contexts while keeping its core interaction. The concept and business possibilities are still being explored.
 
-Rather than treating code as the end goal, I use it as another tool to make ideas testable and functional.
+## Another idea, shaped by the present
 
----
+Alongside Lucky Cookie, I’m working on a different experience inspired by the same interest in creating space for reflection.
 
-## From Fortune Cookie to Lucky Cookie
+This version is centered on how someone might be feeling in the present. It brings together nature-inspired visuals, motion, and a weather API that uses the visitor’s IP address to determine local conditions. The backgrounds change with the time of day and weather outside—sun, rain, fog, and more.
 
-The first version was created under the name **Fortune Cookie**.
+The idea came partly from thinking about the sadness some people feel on a Sunday afternoon, or the uncertainty that can surface in a quiet moment. I’m interested in how a digital experience might acknowledge those feelings and make room for conversations that feel more honest and less focused on appearances.
 
-The original concept focused on recreating the small ritual of opening a fortune cookie digitally:
-
-1. The user enters the experience.
-2. A fortune is revealed.
-3. Random numbers accompany the message.
-4. The result can be saved or shared.
-5. The experience is intentionally limited to one fortune per day.
-
-The initial prototype helped me understand the difference between designing an interface and designing an experience that actually has to behave consistently across browsers, screen sizes, languages, and user actions.
-
-As the project developed, I revisited both the product concept and its identity.
-
-That evolution eventually led to the rename:
-
-**Fortune Cookie → Lucky Cookie**
-
-The new name reflects a project that has grown beyond its original prototype while keeping the same core playful interaction.
+This is a separate idea in development, intended for a different audience and experience.
 
 ---
 
@@ -131,10 +106,6 @@ For me, its value lies elsewhere: it documents the progression from a visual con
 **Version:** 2.0  
 **Status:** Functional / paused for user testing
 
-The current public version is live at:
-
-**https://luckycookie.app**
-
 Development is currently paused before the next UX research phase. The next step is to test the experience with an initial group of **5 potential users**, observing what they understand, what they enjoy, what feels confusing, and what they would change. Their feedback will be used as qualitative input for the next iteration.
 
 The next stages include:
@@ -147,8 +118,6 @@ The next stages include:
 - refining interaction details
 - improving project documentation
 - revisiting parts of the visual and UX system
-
-The project is also being explored beyond its original personal-use concept, although that work is intentionally not documented publicly at this stage.
 
 ---
 
